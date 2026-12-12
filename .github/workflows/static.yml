@@ -27,6 +27,7 @@ jobs:
           mkdir public
           unzip -q catalog-1.zip -d public
           unzip -q catalog-2.zip -d public
+          cp googleee771d98c546c712.html public/
           test -s public/index.html
           test -s public/games/crown-below/index.html
           test -s public/games/greyhaven-demo/index.html
